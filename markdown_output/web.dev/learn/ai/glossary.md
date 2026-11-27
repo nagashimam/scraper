@@ -68,7 +68,7 @@ _Models_ are the most important backbone of an AI system. As its core, a model i
 
 ## Model weights
 
-[_Model weights_](https://developers.google.com/machine-learning/glossary#weight) are numerical values that determine the importance of certain information. These value are continuously updated in model training, until an ideal weight is set. You can modify the weights of open models, such as [Gemma](https://ai.google.dev/gemma/docs/tune).
+[_Model weights_](https://developers.google.com/machine-learning/glossary#weight) are numerical values that determine the importance of certain information. These value are continuously updated in model training, until an ideal weight is set. You can modify the weights of open models, such as [Gemma](https://gemma.ai/tuning/).
 
 ## Opportunities for AI
 

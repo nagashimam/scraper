@@ -26,7 +26,7 @@ For deployment, think of AI platforms along two primary axes. You can choose:
 *   **Where the model runs**: Is it running client-side or server-side?
 *   **Customizability**: How much control do you have over the model's knowledge and capabilities? If you can control the model, meaning you can modify the _model weights_, you can customize its behavior to meet your specific requirements.
 
-**Key Term:** [_Model weights_](https://developers.google.com/machine-learning/glossary#weight) are numerical values that determine the importance of certain information. During training, they are continuously updated until the performance of the model reaches its optimum. You can modify the weights of open models, such as [Gemma](https://ai.google.dev/gemma/docs/tune).
+**Key Term:** [_Model weights_](https://developers.google.com/machine-learning/glossary#weight) are numerical values that determine the importance of certain information. During training, they are continuously updated until the performance of the model reaches its optimum. You can modify the weights of open models, such as [Gemma](https://gemma.ai/tuning/).
 
 ![Examples of models based on platform and control.](/static/learn/ai/platform/images/model-map.jpg)
 

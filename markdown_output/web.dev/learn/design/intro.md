@@ -80,7 +80,7 @@ In the 21st century, the web continued to get bigger and bigger. So did monitors
 
 ### Separate sites
 
-One option is to make a separate subdomain for mobile visitors. But then you have to maintain two separate codebases and designs. And in order to redirect visitors on mobile devices, you'd need to do [user-agent sniffing](https://en.wikipedia.org/wiki/Browser_sniffing), which can be unreliable and spoofed. Chrome has [reduced the user-agent string](https://developers.google.com/privacy-sandbox/protections/user-agent) to prevent such passive fingerprinting. Also, there's no clear line between mobile and not-mobile. Which site do you send tablet devices to?
+One option is to make a separate subdomain for mobile visitors. But then you have to maintain two separate codebases and designs. And in order to redirect visitors on mobile devices, you'd need to do [user-agent sniffing](https://en.wikipedia.org/wiki/Browser_sniffing), which can be unreliable and spoofed. Chrome has [reduced the user-agent string](https://developer.chrome.com/docs/privacy-security/user-agent-client-hints#user-agent-reduction) to prevent such passive fingerprinting. Also, there's no clear line between mobile and not-mobile. Which site do you send tablet devices to?
 
 ### Adaptive layouts
 

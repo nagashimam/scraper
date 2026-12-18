@@ -12,7 +12,7 @@ Automated tests can typically be run by running a script manually, or using a he
 
 Web projects usually have a configuration file—their `package.json` file—that is set up by npm, pnpm, Bun or similar. This configuration file contains your project's dependencies and other information, as well as helper scripts. These helper scripts might include how to build, run or test your project.
 
-Inside `package.json`, you'll need to add a script called `test` that describes how to run your tests. This is important because, when using npm or a similar tool, the ["test" script has special meaning](https://docs.npmjs.com/cli/v10/commands/npm-test). This script _can_ just point to a single file that throws an exception— something like `node tests.js`—but we recommend using it to point to an established test runner.
+Inside `package.json`, you'll need to add a script called `test` that describes how to run your tests. This is important because, when using npm or a similar tool, the ["test" script has special meaning](https://docs.npmjs.com/cli/v10/commands/npm-test). This script _can_ just point to a single file that throws an exception—something like `node tests.js`—but we recommend using it to point to an established test runner.
 
 If you're using [Vitest](https://vitest.dev/guide/) as your test runner, your `package.json` file will look like the following:
 
@@ -52,8 +52,7 @@ If you run your tests locally, your project's online repository (for example, Gi
 
 GitHub, for example, refers to these as "status checks" that you can add through [GitHub Actions](https://github.com/features/actions). GitHub Actions are fundamentally a kind of test: each step must succeed (not fail, or throw an `Error`) for the action to pass. You can apply Actions to all PRs for a project, and a project can require that Actions pass before you contribute code. GitHub's default Node.js action runs `npm test` as one of its steps.
 
-![A screenshot of a GitHub
-Actions test process.](/static/learn/testing/images/github-actions.png)
+![A screenshot of a GitHub Actions test process.](/static/learn/testing/images/github-actions.png)
 
 A screenshot of a GitHub Actions test process.
 
@@ -65,7 +64,7 @@ Once your green PR has been accepted, most codebases run tests _again_ based on 
 
 If you don't do PRs or code review, running tests as part of CI automatically from the `main` branch is a good fallback. This could work for personal projects where PRs don't make sense.
 
-This CI step might seem redundant, especially for projects with small codebases— tests passed during review, so they should pass once a change is in. However, this isn't always true! Your tests might fail suddenly, even after successfully producing green results. Some reasons for this include:
+This CI step might seem redundant, especially for projects with small codebases—tests passed during review, so they should pass once a change is in. However, this isn't always true! Your tests might fail suddenly, even after successfully producing green results. Some reasons for this include:
 
 *   Several changes were accepted "at once", sometimes known as a race condition, and they affect each other in subtle, untested ways.
 *   Your tests aren't reproducible, or they test "flaky" code—they can both pass and fail with no code changes.

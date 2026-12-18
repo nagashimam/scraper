@@ -128,7 +128,7 @@ In our next module, you'll learn about [generative AI](/learn/ai/generative), wh
 
 ### Resources
 
-Of you're interested in understanding the math behind predictive AI, we recommend you review these resources:
+If you're interested in understanding the math behind predictive AI, we recommend you review these resources:
 
 *   Machine Learning crash courses on [classification](https://developers.google.com/machine-learning/crash-course/classification), [linear regression](https://developers.google.com/machine-learning/crash-course/linear-regression), and [logistic regression](https://developers.google.com/machine-learning/crash-course/logistic-regression).
 *   Your course author, Janna Lipenkova, wrote more about the topic of predictive AI in chapter 4 of [_The Art of AI Product Development: Delivering Business Value_](https://www.google.com/books/edition/The_Art_of_AI_Product_Development/XHZmEQAAQBAJ).

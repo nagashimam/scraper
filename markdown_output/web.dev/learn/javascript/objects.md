@@ -132,26 +132,6 @@ myObject;
 
 As with using constructors for primitive values, using constructors for objects rarely has any benefits over using object literal notation. Even when creating empty objects to be populated with values later, developers tend to favor object literal notation for the sake of simplicity.
 
-## Check your understanding
-
-What kinds of notation can you use to set an object's properties?
-
-Dot notation
-
-Bracket notation
-
-Period notation
-
-Line notation
-
-Which of the following is the correct syntax for getting the value of `myProp`
-
-`myObj["myProp"];`
-
-`myObj{"myProp"};`
-
-`myObj("myProp");`
-
 Except as otherwise noted, the content of this page is licensed under the [Creative Commons Attribution 4.0 License](https://creativecommons.org/licenses/by/4.0/), and code samples are licensed under the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0). For details, see the [Google Developers Site Policies](https://developers.google.com/site-policies). Java is a registered trademark of Oracle and/or its affiliates.
 
 Last updated 2024-03-31 UTC.

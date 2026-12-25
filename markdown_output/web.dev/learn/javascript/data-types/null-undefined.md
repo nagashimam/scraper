@@ -41,13 +41,16 @@ A function explicitly returns `undefined` when its [`return` statement](/learn/j
 
 Although `undefined` and `null` have some functional overlap, they have different purposes. In the strictest sense, `null` represents a value intentionally defined as "blank," and `undefined` represents a lack of any assigned value.
 
-`null` and `undefined` are [loosely equal, but not strictly equal](/learn/javascript/comparison#type-coercion-equality). The loose equality operator coerces operands of different types to boolean values, making `null` and `undefined` both `false`. The strict equality operator considers operands of different data types to be unequal.
+`null` and `undefined` are [loosely equal, but not strictly equal](/learn/javascript/comparison#type-coercion-equality). The loose equality operator treats `null` and `undefined` as equal to each other, but not to other falsy values such as `false`, `0`, or `""`. The strict equality operator considers operands of different data types to be unequal.
 
 ```
 null == undefined
 > true
 
 null === undefined
+> false
+
+null == false
 > false
 ```
 
